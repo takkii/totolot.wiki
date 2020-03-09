@@ -23,3 +23,7 @@ Ruby用入力補完辞書を外部から読み込む機能があります。
 
 本体の変更や修正が終わるまでお待ちください。
 ```
+
+### Mainly work on master branch, so please wait for a while if you encounter a problem,
+
+Take measures such as changing to a function to read other dictionaries created by me,
